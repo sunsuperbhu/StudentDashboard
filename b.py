@@ -650,6 +650,28 @@ def student_study_hours_bar_chart():
     plt.show()
 
 
+# Function to show study hours as a pie chart
+def pie_chart(students):
+    names = []
+    study_hours = []
+    for student in students:
+        if student.total_hours is not None and student.total_hours > 0:
+            names.append(student.name or student.student_id)
+            study_hours.append(student.total_hours)
+    if len(study_hours) == 0:
+        print("No study hour data available!")
+        return
+    plt.figure(figsize=(7, 7))
+    plt.pie(
+        study_hours,
+        labels=names,
+        autopct='%1.1f%%',
+        startangle=90
+    )
+    plt.title("Student-wise Study Hours Distribution")
+    plt.show()
+
+
 # Data Visualization submenu - CO4 will be implemented step by step
 def data_visualization_menu(students):
 
@@ -657,7 +679,8 @@ def data_visualization_menu(students):
         print("\n--- DATA VISUALIZATION ---")
         print("1. Student Study Hours - Line Chart")
         print("2. Student Study Hours - Bar Chart")
-        print("3. Back to Main Menu")
+        print("3. Student Study Hours - Pie Chart")
+        print("4. Back to Main Menu")
 
         choice = input("\nEnter your choice: ").strip()
 
@@ -666,9 +689,11 @@ def data_visualization_menu(students):
         elif choice == "2":
             student_study_hours_bar_chart()
         elif choice == "3":
+            pie_chart(students)
+        elif choice == "4":
             break
         else:
-            print("Invalid choice! Please select 1 to 3.")
+            print("Invalid choice! Please select 1 to 4.")
 
 
 # Class Summary and Reports submenu
