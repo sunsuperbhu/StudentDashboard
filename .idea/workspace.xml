@@ -5,6 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ff0e624f-dc37-4bda-ac56-782b684963a7" name="Changes" comment="hi">
+      <change afterPath="$PROJECT_DIR$/.idea/labtwo.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/emp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/labone.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -12,7 +15,19 @@
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="https://github.com/sunsuperbhu/StudentDashboard" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -29,23 +44,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0" />
-      <entry key="M5" value="1.0" />
-      <entry key="M10" value="1.0" />
-      <entry key="M15" value="1.0" />
-      <entry key="M30" value="1.0" />
-      <entry key="H1" value="1.0" />
-      <entry key="H2" value="1.0" />
-      <entry key="H4" value="1.0" />
-      <entry key="D1" value="1.0" />
-      <entry key="W1" value="1.0" />
+      <entry key="MS100" value="1.0000000000003877" />
+      <entry key="MS500" value="1.0033228777414283" />
+      <entry key="S2" value="1.3570029124433036" />
+      <entry key="S5" value="2.2851037987258205" />
+      <entry key="S10" value="3.4442268412431583" />
+      <entry key="S30" value="7.119167993641399" />
+      <entry key="S60" value="10.869197896621777" />
+      <entry key="M2" value="14.845171337718773" />
+      <entry key="M5" value="21.318869671470978" />
+      <entry key="M10" value="29.818441823210144" />
+      <entry key="M15" value="35.420178269281976" />
+      <entry key="M30" value="43.680707429412756" />
+      <entry key="H1" value="49.220054813329504" />
+      <entry key="H2" value="52.43803523015068" />
+      <entry key="H4" value="54.17370026142756" />
+      <entry key="D1" value="55.68911543730509" />
+      <entry key="W1" value="55.955425930367205" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -67,23 +82,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.6506709277209668" />
-      <entry key="MS500" value="0.9176398823113651" />
-      <entry key="S2" value="0.9787416503974358" />
-      <entry key="S5" value="0.9914418065903038" />
-      <entry key="S10" value="0.9957117085734725" />
-      <entry key="S30" value="0.9985685213711886" />
-      <entry key="S60" value="0.9992840043607165" />
-      <entry key="M2" value="0.9996419380761876" />
-      <entry key="M5" value="0.9998567598425354" />
-      <entry key="M10" value="0.9999283773563662" />
-      <entry key="M15" value="0.9999522510009146" />
-      <entry key="M30" value="0.9999761252154545" />
-      <entry key="H1" value="0.9999880625364758" />
-      <entry key="H2" value="0.9999940312504249" />
-      <entry key="H4" value="0.9999970156207592" />
-      <entry key="D1" value="0.9999995026028413" />
-      <entry key="W1" value="0.9999999289432479" />
+      <entry key="MS100" value="0.9201876506252318" />
+      <entry key="MS500" value="0.986770064793113" />
+      <entry key="S2" value="1.351222783161747" />
+      <entry key="S5" value="2.2685954925805394" />
+      <entry key="S10" value="3.3861207812657117" />
+      <entry key="S30" value="6.99851214234376" />
+      <entry key="S60" value="10.759786402841387" />
+      <entry key="M2" value="14.767507846288899" />
+      <entry key="M5" value="21.277016590908815" />
+      <entry key="M10" value="29.792479350255903" />
+      <entry key="M15" value="35.400839671716106" />
+      <entry key="M30" value="43.66958769327462" />
+      <entry key="H1" value="49.214017088028285" />
+      <entry key="H2" value="52.4348785704146" />
+      <entry key="H4" value="54.17208489179594" />
+      <entry key="D1" value="55.68884082932089" />
+      <entry key="W1" value="55.95538656572934" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -95,22 +110,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.emp.executor": "Run",
+    "Python.labone.executor": "Run",
+    "Python.labtwo.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -142,7 +161,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796294113351</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="hi">
+      <option name="closed" value="true" />
+      <created>1796816410072</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796816410072</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
